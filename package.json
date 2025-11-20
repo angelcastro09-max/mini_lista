@@ -1,0 +1,13 @@
+{
+  "name": "mini-lista-de-tareas",
+  "version": "1.0.0",
+  "description": "Aplicación de consola para gestionar tareas en JavaScript",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": ["tareas", "javascript", "consola", "gestión"],
+  "author": "Miguel",
+  "license": "MIT"
+}
